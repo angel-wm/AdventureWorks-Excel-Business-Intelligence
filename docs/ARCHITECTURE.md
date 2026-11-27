@@ -1,5 +1,7 @@
 # Workbook Architecture
 
+[Ver versión en español](es/ARCHITECTURE.md)
+
 **Status: Implemented.** Seven source tables load into worksheets and the Data Model; six relationships are active. Shipped sales, units, distinct orders, average order value, fixed-window RFM and the sales and customer dashboards have bounded local validation. See [model validation](validation/2026-11-06-model-relationships.md) and [dashboard validation](validation/2026-11-08-dashboards.md). The [evidence index](validation/README.md) separates checkpoints and current verification; [Scope decisions](DECISIONS.md) records accepted limits.
 
 ## Data flow

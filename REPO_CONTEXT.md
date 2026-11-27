@@ -30,6 +30,7 @@
 | Validation / evidence | [Validation Plan](docs/VALIDATION_PLAN.md), [Evidence Index](docs/validation/README.md), selected Jira issue | Plan defines coverage; the index distinguishes historical checkpoints and current executable checks | Accepting work, auditing calculations or reviewing a release |
 | AI tool boundaries | [AI Workflow](docs/AI_WORKFLOW.md) | Exercised Codex, Excel MCP, native Excel and add-in operations, with verification limits | Assigning automation or assessing actual capability |
 | Documentation conventions | [Repository Documentation Readability skill](.agents/skills/repository-documentation-readability/SKILL.md) | Author's local RDR guidance for documentation presentation, not project business logic | Writing or substantially reviewing repository documentation |
+| Spanish portfolio documentation | [Spanish README](README.es.md) and its linked guides | Spanish companion to the canonical English documentation | Exploring the project in Spanish |
 
 **Missing information:** **None** means the native records explicitly show no such work; **Not documented** means no maintained source exists; **Unknown** means the available snapshot or permissions cannot establish the answer. If Jira cannot be reached, do not infer live issue status from this map or an older state document.
 

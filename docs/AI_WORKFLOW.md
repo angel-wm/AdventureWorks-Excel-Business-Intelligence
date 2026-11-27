@@ -1,5 +1,7 @@
 # AI-assisted Excel workflow
 
+[Ver versión en español](es/AI_WORKFLOW.md)
+
 Use AI for bounded workbook work, then inspect the real result and reconcile consequential calculations against source. A successful tool reply alone does not establish correctness.
 
 ## Exercised tools
@@ -35,4 +37,4 @@ When using the ChatGPT add-in, keep the intended workbook and signed-in pane act
 
 ## Documentation
 
-Use the owner's [local documentation skill](../.agents/skills/repository-documentation-readability/SKILL.md). Keep project documentation in English and communicate with the owner in Spanish. State built, checked and unverified behavior separately; [Scope decisions](DECISIONS.md) holds analytical exceptions and [Current State](CURRENT_STATE.md) holds the dated work/publication snapshot.
+Use the owner's [local documentation skill](../.agents/skills/repository-documentation-readability/SKILL.md). Keep the canonical documentation in English and communicate with the owner in Spanish. Keep the [Spanish portfolio documentation](../README.es.md) aligned when updating its English counterparts. State built, checked and unverified behavior separately; [Scope decisions](DECISIONS.md) holds analytical exceptions and [Current State](CURRENT_STATE.md) holds the dated work/publication snapshot.

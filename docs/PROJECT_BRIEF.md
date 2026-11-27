@@ -1,5 +1,7 @@
 # Project Brief
 
+[Ver versión en español](es/PROJECT_BRIEF.md)
+
 **Status:** The agreed workbook scope was delivered and the original four phases accepted. This brief defines requirements; the [evidence index](validation/README.md), [scope decisions](DECISIONS.md) and [handoff](HANDOFF.md) establish the delivered scope and qualifications.
 
 ## Purpose

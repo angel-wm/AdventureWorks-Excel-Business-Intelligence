@@ -1,5 +1,7 @@
 # Jira Workflow — AdventureWorks Excel BI
 
+[Ver versión en español](es/JIRA_WORKFLOW.md)
+
 **Workflow:** Jira is authoritative for current work status. The original four-phase closure and later follow-up are summarized in [Current State](CURRENT_STATE.md); this document defines the process.
 
 Jira tracks **work status and review**. GitHub contains the versioned source, workbook artifacts and technical documentation. Keep task descriptions focused; do not duplicate the canonical metric or source definitions in Jira.

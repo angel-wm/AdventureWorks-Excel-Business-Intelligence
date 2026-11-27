@@ -1,5 +1,7 @@
 # Scope decisions and accepted limitations
 
+[Ver versión en español](es/DECISIONS.md)
+
 This is the maintained record of analytical boundaries. Historical tests remain in the [evidence index](validation/README.md); live work status belongs to Jira.
 
 ## Currency

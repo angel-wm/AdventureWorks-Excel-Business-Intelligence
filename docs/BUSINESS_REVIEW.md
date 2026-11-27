@@ -1,5 +1,7 @@
 # What the sample supports
 
+[Ver versión en español](es/BUSINESS_REVIEW.md)
+
 **Question:** how do order volume and observed repeat purchasing differ across entry methods and customer populations?
 
 This report uses the seven pinned OLTP files, shipped orders and eligible lines from **2022-05-30 through 2025-06-29**. Customer recency is measured at **2025-06-29**. It is a fixed-source case study, not a live dashboard selection or a forecast. Reproduce the tables with [the verification command](HANDOFF.md#reproduce-the-checks); exact results are retained in the [checked output](validation/results/2026-11-08-checks.json).

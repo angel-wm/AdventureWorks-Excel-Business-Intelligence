@@ -1,5 +1,7 @@
 # Roadmap — Four-Phase Delivery
 
+[Ver versión en español](es/ROADMAP.md)
+
 **Phase closure:** All four original phases were marked Done in Jira by 2026-11-08, with documented coverage boundaries and accepted exceptions. The phase 3 acceptance was performed by the project assistant; the owner subsequently reported completing a workbook review. See [Current State](CURRENT_STATE.md) for the dated snapshot; live status belongs to Jira.
 
 The target is a **short, AI-accelerated** BI project. The 8–12 working-day estimate (about 24–48 hours of effort) is provisional, not a promise. The ranges below are directional and may overlap or require rework.

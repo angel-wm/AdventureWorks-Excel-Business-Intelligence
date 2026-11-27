@@ -1,5 +1,7 @@
 # Validation evidence index
 
+[Ver versión en español](../es/VALIDATION_EVIDENCE.md)
+
 Read [Handoff](../HANDOFF.md) for the designated workbook and current controls, [Validation Plan](../VALIDATION_PLAN.md) for coverage, and [Scope decisions](../DECISIONS.md) for accepted exceptions. Jira owns live issue status. A dated record preserves what was observed on its own baseline, including any then-pending work; it is not automatically a current instruction.
 
 ## Current follow-up

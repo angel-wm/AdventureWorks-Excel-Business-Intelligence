@@ -1,5 +1,7 @@
 # Validation Plan
 
+[Ver versión en español](es/VALIDATION_PLAN.md)
+
 **Status:** The owner accepted the documented coverage boundaries for phase 4, which was marked Done on 2026-11-08. Several broader checks remain unperformed; results below describe coverage, not blanket verification. See the [source evidence](validation/2026-11-06-initial-sales-load.md), [model evidence](validation/2026-11-06-model-relationships.md), [audit follow-up](validation/2026-11-07-audit-remediation.md), [dashboard validation](validation/2026-11-08-dashboards.md) and [owner review follow-up](validation/2026-11-08-workbook-review-follow-up.md) for baselines, dates and limitations.
 
 ## Coverage and accepted exclusions

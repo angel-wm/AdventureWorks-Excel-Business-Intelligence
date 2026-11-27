@@ -1,5 +1,7 @@
 # Workbook handoff
 
+[Ver versión en español](es/HANDOFF.md)
+
 The designated artifact is the `AdventureWorks-BI.xlsx` whose SHA-256 is recorded in [handoff.json](handoff.json), under artifact ID **AWBI-2026-11-08-audit-closure**. The manifest, workbook and [closure evidence](validation/2026-11-08-audit-closure.md) must travel together.
 
 The owner published this workbook in [commit 431284a](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence/tree/431284ac4cfd255a8082a36b88cff1951f0d61a8). Use that immutable tree and verify the manifest hash. Later verifier and documentation maintenance does not change the designated workbook. No GitHub Release or tag is required or claimed.

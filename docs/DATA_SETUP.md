@@ -1,5 +1,7 @@
 # Prepare the AdventureWorks source files
 
+[Ver versión en español](es/DATA_SETUP.md)
+
 The workbook contains the current sample data, so it can be inspected without the original files. To refresh it, use Excel 365 Desktop and place the seven source files alongside the workbook using the structure below. Excel may request source or privacy confirmation during refresh.
 
 ## Download the selected source

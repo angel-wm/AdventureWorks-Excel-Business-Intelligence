@@ -1,5 +1,7 @@
 # KPI Catalog — Delivered Definitions
 
+[Ver versión en español](es/KPI_CATALOG.md)
+
 **Status:** Delivered workbook definitions and explicitly scoped report metrics. The [evidence index](validation/README.md) identifies current and historical checks; [Scope decisions](DECISIONS.md#metric-scope) explains exclusions. A listed optional definition is not a delivered workbook feature.
 
 ## Order eligibility

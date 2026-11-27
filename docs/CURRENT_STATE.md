@@ -1,5 +1,7 @@
 # Current State
 
+[Ver versión en español](es/CURRENT_STATE.md)
+
 **Reviewed:** 2026-11-08. This is a dated snapshot. Jira is authoritative for live work status; Git and GitHub establish publication.
 
 ## Delivered artifact

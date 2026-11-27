@@ -1,5 +1,7 @@
 # AdventureWorks — Excel Business Intelligence
 
+[Ver versión en español](README.es.md)
+
 An Excel 365 Desktop portfolio that turns Microsoft AdventureWorks OLTP transactions into interactive sales analysis, descriptive customer RFM and a fixed-volume pricing scenario. Power Query prepares the data; the Data Model connects sales, customers, products and territories.
 
 **Delivery:** the original four phases were accepted. The later audit corrections and exact workbook identity are recorded in [Current State](docs/CURRENT_STATE.md) and [Handoff](docs/HANDOFF.md). A local correction is not automatically a published update.
