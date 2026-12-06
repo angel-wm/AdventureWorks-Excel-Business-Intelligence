@@ -2,6 +2,8 @@
 
 [English](README.md) · **Español**
 
+[![Excel 365 Desktop](https://img.shields.io/badge/Excel-365%20Desktop-217346)](#abre-y-verifica-el-libro) [![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-blue)](LICENSE)
+
 Proyecto de portafolio en Excel 365 de escritorio que transforma transacciones de Microsoft AdventureWorks OLTP en un análisis interactivo de ventas, una segmentación descriptiva de clientes mediante RFM y un escenario de precios a volumen constante. Power Query prepara los datos y el modelo de datos vincula ventas, clientes, productos y territorios.
 
 Se aceptaron las cuatro fases originales. El [estado del proyecto](docs/es/CURRENT_STATE.md) y la [guía de entrega](docs/es/HANDOFF.md) documentan las correcciones de auditoría y la versión exacta del libro publicado.
