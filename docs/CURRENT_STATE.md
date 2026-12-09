@@ -2,7 +2,7 @@
 
 [Ver versión en español](es/CURRENT_STATE.md)
 
-**Reviewed:** 2026-11-08. This is a dated snapshot. Jira is authoritative for live work status; Git and GitHub establish publication.
+**Status: Complete and published.** Verified on 2026-12-08. The four delivery phases and both audit follow-ups are Done in [Jira](https://angel231995.atlassian.net/jira/software/projects/AWBI/boards/2).
 
 ## Delivered artifact
 
@@ -19,7 +19,7 @@ The [business review](BUSINESS_REVIEW.md) adds reproducible order-entry-method, 
 | Phase 3 — [AWBI-4](https://angel231995.atlassian.net/browse/AWBI-4) | Done on 2026-11-07 |
 | Phase 4 — [AWBI-5](https://angel231995.atlassian.net/browse/AWBI-5) | Done on 2026-11-08, with accepted coverage boundaries |
 | Audit follow-up — [AWBI-21](https://angel231995.atlassian.net/browse/AWBI-21) | Done on 2026-11-08 after version-linked review of published `431284a` |
-| Verifier maintenance — [AWBI-22](https://angel231995.atlassian.net/browse/AWBI-22) | 29 regression tests and full verifier v2 PASS; current publication/acceptance status belongs to the live issue |
+| Verifier maintenance — [AWBI-22](https://angel231995.atlassian.net/browse/AWBI-22) | Done on 2026-11-18. All 29 regression tests and the full v2 verifier passed on review |
 
 Original phase acceptance was performed by the project assistant. The owner later reported completing a human workbook review; this does not imply independent repetition of each technical check. Subsequent fixes do not retrospectively change the earlier test baselines. Use the [evidence index](validation/README.md) to distinguish them.
 
@@ -27,7 +27,7 @@ Original phase acceptance was performed by the project assistant. The owner late
 
 The owner published the 14-point audit corrections in [commit 431284a](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence/commit/431284ac4cfd255a8082a36b88cff1951f0d61a8). Local HEAD and public GitHub `main` were verified at that commit on 2026-11-08 before the later verifier maintenance. Commit `30b4ea8f37e3ee6ab3ba1af6260708591ee00ac4` is the earlier audit baseline.
 
-The designated workbook is **AWBI-2026-11-08-audit-closure**, identified by [handoff.json](handoff.json) and published in commit `431284a`. The subsequent verifier, test and documentation maintenance leaves its bytes unchanged. Its own checks and publication boundary are recorded in the [maintenance evidence](validation/2026-11-08-verifier-hardening.md); the owner performs Git commits. No tag or GitHub Release is required or claimed.
+The designated workbook is **AWBI-2026-11-08-audit-closure**, identified by [handoff.json](handoff.json) and published in commit `431284a`. The subsequent verifier maintenance was published in [commit `e549130`](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence/commit/e54913060ca1aa320bf04df52e5113600cfd5a86) and preserved the designated workbook. The [maintenance evidence](validation/2026-11-08-verifier-hardening.md) records the initial checks. [AWBI-22](https://angel231995.atlassian.net/browse/AWBI-22) records the later review and closure.
 
 ## Maintained decisions
 
