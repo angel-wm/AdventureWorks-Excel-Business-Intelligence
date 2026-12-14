@@ -6,7 +6,7 @@
 
 An Excel 365 Desktop portfolio that turns Microsoft AdventureWorks OLTP transactions into interactive sales analysis, descriptive customer RFM and a fixed-volume pricing scenario. Power Query prepares the data; the Data Model connects sales, customers, products and territories.
 
-**Delivery:** the original four phases were accepted. The later audit corrections and exact workbook identity are recorded in [Current State](docs/CURRENT_STATE.md) and [Handoff](docs/HANDOFF.md). A local correction is not automatically a published update.
+**Status: Complete and published.** All four delivery phases and both audit follow-ups are closed. See [Current State](docs/CURRENT_STATE.md) for the audit results and [Handoff](docs/HANDOFF.md) for the exact published workbook.
 
 ## What the analysis shows
 
